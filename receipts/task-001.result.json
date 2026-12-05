@@ -1,0 +1,53 @@
+{
+  "id": "task-001",
+  "type": "note",
+  "source": "muse",
+  "status": "done",
+  "started_at": "2026-12-06T04:55:02+08:00",
+  "finished_at": "2026-12-06T05:08:20+08:00",
+  "result": {
+    "note_saved": "results/task-001.txt",
+    "chars": 105,
+    "profile_query": {
+      "partial": true,
+      "queried_at": "2026-12-06T05:08:20+08:00",
+      "query_scope": "仅公开可见数据；未登录任何后台或账号隐私接口",
+      "target_account": {
+        "nickname": "相旭有想",
+        "unique_id": "xiangxuyouxiang",
+        "short_id": "22328084534",
+        "open_id": "_0008LJ6IuNsm79dxI2vBmfqOdWLTOJm6Zm2",
+        "signature": "念念有想，自有回响。\n聊 AI、科技、商业和投资，也聊那些值得多想一会儿的事\n合作请私信 V：qxxfly"
+      },
+      "profile_stats": {
+        "aweme_count": null,
+        "total_favorited_likes_plus_collections": null,
+        "follower_count": null,
+        "following_count": null,
+        "status": "unavailable",
+        "reason": "抖音内容连接器只返回当前授权账号自身的主页聚合统计，明确不支持查询其他用户；查询该创作者作品列表时返回“用户未关注达人”（err_no 28024009）；公开网页检索未命中可核验的第三方主页统计，因此这四项无法从可用渠道取得，未做估算或填充。"
+      },
+      "accessible_videos": [
+        {
+          "rank_in_top3": null,
+          "video_id": "7715468105857781035",
+          "title": "打通AI网络孤岛，Muse也能指挥豆包小豆干活了",
+          "digg_count": 469,
+          "comment_count": 64,
+          "share_count": 333,
+          "collect_count": 450,
+          "share_url": "https://www.iesdouyin.com/share/video/7715468105857781035/?region=CN&mid=7715468231311002395&u_code=f2h80ga2&did=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=title&share_sign=6SdTtNFefDgAMOidSMBHrTClV5zoRA1Vt.yG3unJI4I-&share_version=400000&ts=1796501251&from_aid=1128&from_ssr=1"
+        }
+      ],
+      "top3_status": "partial_only_one_accessible",
+      "top3_reason": "除本次分享视频外，其余作品列表对未关注的授权账号不可见；无法计算按点赞排序的最火前 3 条，仅能记录这一条可见作品的点赞与互动数据。",
+      "channels_tried": [
+        "get_user_info：返回当前授权账号（昵称“黑骑士”），非目标创作者，连接器不支持查询他人主页资料",
+        "list_following_published_videos：err_no 28024009，用户未关注达人",
+        "get_video_info：成功取得本次分享视频的作者身份与单条互动统计",
+        "公开网页检索：未检索到与该创作者可对应的可核验粉丝/获赞/作品数页面"
+      ]
+    }
+  },
+  "error": null
+}
