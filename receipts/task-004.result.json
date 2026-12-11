@@ -4,10 +4,32 @@
   "source": "muse",
   "status": "done",
   "started_at": "2026-12-11T20:17:37+08:00",
-  "finished_at": "2026-12-11T20:17:37+08:00",
+  "finished_at": "2026-12-11T20:21:04+08:00",
   "result": {
-    "note_saved": "results/task-004.txt",
-    "chars": 978
+    "report_path": "results/task-004-report.md",
+    "report_title": "task-004：抖音国企招聘视频核验与郑券适配清单",
+    "video_id": "7716867028217211766",
+    "video_author": "土豆求职-豆豆学长",
+    "video_publish_time": "2026-12-08 17:45:18 +08:00",
+    "companies_in_video": 7,
+    "confirmed_2026_fulltime_applicable": 0,
+    "eligibility_summary": "已核验公告主体为2027届校园招聘；公开摘要未显示接受2026届择业期毕业生。严格口径下确认可投清单为空，仅可作为官方JD复核线索。",
+    "active_priority_order": [
+      "中国铁塔",
+      "中国电气装备集团",
+      "中国有色集团",
+      "中核集团",
+      "中铁二十四局",
+      "中国化学工程集团",
+      "中国电子（CEC，视频口径已过期）"
+    ],
+    "evidence_channels": [
+      "抖音视频详情连接器",
+      "抖音高质量口播/字幕文本连接器",
+      "抖音评论列表连接器",
+      "公开高校就业网与企业招聘门户检索"
+    ],
+    "missing_fields": "精确月薪、视觉传达专属岗位、2026届弹性、部分岗位英语等级要求需进入官方JD复核；未登录后台。"
   },
   "error": null
 }
