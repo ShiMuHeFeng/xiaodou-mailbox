@@ -1,0 +1,13 @@
+{
+  "id": "task-004",
+  "type": "note",
+  "source": "muse",
+  "status": "done",
+  "started_at": "2026-12-11T20:17:37+08:00",
+  "finished_at": "2026-12-11T20:17:37+08:00",
+  "result": {
+    "note_saved": "results/task-004.txt",
+    "chars": 978
+  },
+  "error": null
+}
